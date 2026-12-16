@@ -164,3 +164,47 @@ footer { border-top: 1px solid #E0DACD; }
   .cta { padding: 40px 24px; }
   .cta h2 { font-size: 34px; }
 }
+
+/* Download CV */
+.nav-cv { all: unset; cursor: pointer; color: var(--on-dark); font-size: 15px; min-height: 44px; display: inline-flex; align-items: center; }
+.nav-cv:hover { color: var(--sand); }
+.nav-cv:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+button.btn { cursor: pointer; font-family: inherit; }
+.about-text .actions { margin-top: 12px; }
+
+.cv-dialog { width: min(560px, calc(100% - 32px)); max-height: calc(100% - 32px); padding: 0; border: 0; border-radius: 24px; background: #fff; color: var(--ink); box-shadow: 0 24px 80px rgba(14, 26, 43, .35); }
+.cv-dialog::backdrop { background: rgba(14, 26, 43, .7); }
+.cv-inner { position: relative; padding: 36px 36px 32px; }
+.cv-step { display: flex; flex-direction: column; gap: 12px; }
+.cv-step[hidden] { display: none; }
+.cv-step h3 { font-size: 28px; line-height: 1.2; padding-right: 48px; }
+.cv-intro, .cv-done-text { font-size: 16px; line-height: 1.6; color: var(--body); }
+.cv-link { color: var(--eyebrow); font-weight: 600; text-decoration: underline; }
+.cv-form { display: flex; flex-direction: column; gap: 16px; margin-top: 8px; }
+.field { display: flex; flex-direction: column; gap: 6px; }
+.field[hidden] { display: none; }
+.field label { font-size: 14px; font-weight: 600; }
+.req { color: #B42318; }
+.opt { font-weight: 400; color: var(--muted); }
+.field input[type="email"], .field input[type="text"], .field select, .field textarea {
+  font: inherit; font-size: 16px; color: var(--ink); background: #fff;
+  border: 1.5px solid #C9C2B2; border-radius: 12px; padding: 12px 14px; min-height: 48px; width: 100%;
+}
+.field textarea { resize: vertical; min-height: 110px; line-height: 1.5; }
+.field input:focus, .field select:focus, .field textarea:focus { outline: 3px solid var(--accent); outline-offset: 1px; border-color: var(--navy); }
+.field [aria-invalid="true"] { border-color: #B42318; }
+.field-error, .form-error { margin: 0; font-size: 14px; color: #B42318; }
+.field-error[hidden], .form-error[hidden] { display: none; }
+.form-error a { text-decoration: underline; font-weight: 600; }
+.field.check { flex-direction: row; align-items: flex-start; gap: 10px; }
+.field.check input { width: 20px; height: 20px; margin: 2px 0 0; flex-shrink: 0; accent-color: var(--navy); }
+.field.check label { font-weight: 400; font-size: 14px; line-height: 1.5; color: var(--body); }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.cv-submit { align-self: flex-start; border: 0; }
+.cv-submit[disabled] { opacity: .6; cursor: wait; }
+.cv-close { top: 16px; right: 16px; }
+
+@media (max-width: 720px) {
+  .cv-inner { padding: 28px 22px 24px; }
+  .cv-step h3 { font-size: 24px; }
+}
