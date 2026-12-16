@@ -1,3 +1,12 @@
+// Sticky navigation: add a shadow once the page is scrolled
+(function () {
+  var bar = document.querySelector('.topbar');
+  if (!bar) return;
+  function update() { bar.classList.toggle('is-scrolled', window.scrollY > 8); }
+  window.addEventListener('scroll', update, { passive: true });
+  update();
+})();
+
 // "Selected work": filters, "show all" and project details dialog
 (function () {
   var chips = document.querySelectorAll('.chip[data-filter]');
@@ -86,7 +95,7 @@
 
 // Download CV form
 // Paste the address of your Google Apps Script web app here (see tools/cv-form/README.md)
-var CV_ENDPOINT = '';
+var CV_ENDPOINT = 'https://script.google.com/macros/s/AKfycbwqupsygWu8cXDVOSMbmWdkUZq9LrjmgEPANU20XcIbu17to1yhzBrx8Pno3XXUjOCG/exec';
 var CV_CONTACT_EMAIL = 'kingaxkornacka@gmail.com';
 
 (function () {
