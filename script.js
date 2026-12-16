@@ -86,7 +86,7 @@
 
 // Download CV form
 // Paste the address of your Google Apps Script web app here (see tools/cv-form/README.md)
-var CV_ENDPOINT = '';
+var CV_ENDPOINT = 'https://script.google.com/macros/s/AKfycbwqupsygWu8cXDVOSMbmWdkUZq9LrjmgEPANU20XcIbu17to1yhzBrx8Pno3XXUjOCG/exec';
 var CV_CONTACT_EMAIL = 'kingaxkornacka@gmail.com';
 
 (function () {
