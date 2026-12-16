@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kinga Kornacka | UX & Data Portfolio</title>
+  <link rel="icon" type="image/png" href="../../images/favicon.png">
+  <link href="style.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+  <!-- Hotjar Tracking Code for http://kingakornacka.com/ -->
+<script>
+    (function(h,o,t,j,a,r){
+        h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+        h._hjSettings={hjid:6413980,hjsv:6};
+        a=o.getElementsByTagName('head')[0];
+        r=o.createElement('script');r.async=1;
+        r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+        a.appendChild(r);
+    })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+</script>
+
+  
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="navbar" data-aos="fade-down">
+  <div class="logo">Kinga Kornacka</div>
+  <button class="menu-toggle" aria-label="Open menu">☰</button>
+  <div class="nav-links">
+    <a href="#projects" class="button--tertiary">Projects</a>
+   <!-- <a href="#about" class="button--tertiary">About me</a> -->
+    <a href="#services" class="button--tertiary">Offer</a>
+    <a href="#consultation" class="button">Consultation</a>
+  </div>
+  <div id="progress-bar"></div>
+</nav>
+
+<!-- Hero -->
+<header class="container hero fade-in text-center" id="hero" data-aos="fade-up">
+  <h1>Hi, I'm <span id="dynamic-text"><span id="dynamic-content"></span><span id="cursor">_</span></span></h1>
+ <!--  <p>I design services and user experiences based on thorough research, structured information architecture as well as project documentation, and data analysis.</p> -->
+
+  <div class="hero-preview flex-center">
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="../../images/UX-research-hero_icon.png" alt="UX Research Icon" class="flip-card-icon">
+        </div>
+        <div class="flip-card-back">
+          <h3>UX Research</h3>
+          <p>Understanding user emotions and behaviors through interviews, workshops and usability testing.</p>
+        </div>
+      </div>
+    </div>
+
+    <!--<div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="../../images/IA-hero_icon.png" alt="Information Architecture Icon" class="flip-card-icon">
+        </div>
+        <div class="flip-card-back">
+          <h3>Information Architecture</h3>
+          <p>Structuring content into logical, intuitive systems that enhance user understanding and navigation.</p>
+        </div>
+      </div>
+    </div> -->
+
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="../../images/data_analytics-hero_icon.png" alt="Analytics Icon" class="flip-card-icon" >
+        </div>
+        <div class="flip-card-back">
+          <h3>Data Analytics</h3>
+          <p>Analyzing data patterns, exploring trends and user behaviors to support data-driven decision-making.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="../../images/automations-hero-icon.png" alt="Automations Icon" class="flip-card-icon">
+        </div>
+        <div class="flip-card-back">
+          <h3>Automations</h3>
+          <p>Reducing manual effort and human error by building smart, automated workflows and tools.</p>
+        </div>
+      </div>
+    </div>
+
+    
+  </div>
+
+  <a href="#projects" class="button inline-block"><span>Scroll to examples</span></a>
+</header>
+
+<!-- Testimonials -->
+<section id="testimonials" class="section-dark fade-in" data-aos="fade-up">
+  <div class="section-divider"></div>
+  <div class="container">
+    <!-- <h2>What others say</h2>  -->
+    <div class="testimonial-grid">
+      <div class="testimonial-card">
+        <p>"Kinga was my guide, sharing her vast knowledge and helping me run user tests. Her dedication and empathetic approach made working with her an absolute pleasure.<br>Kinga is truly passionate about optimization and has a deep understanding of user behavior."</p>
+        <h4>– Tomek, Product Designer</h4>
+      </div>
+      <div class="testimonial-card">
+        <p>"What truly sets Kinga apart is her deep empathy and commitment to understanding users' real needs and challenges. She doesn’t just gather insights and feedback - she actively listens, asks the right questions and translates findings into meaningful improvements. On top of that, her ability to coordinate projects and maintain clear, detailed documentation keeps everything running smoothly."</p>
+        <h4>– Klaudia, Product Owner</h4>
+      </div>
+      <div class="testimonial-card">
+        <p>"One of Kinga’s standout qualities is her adaptability. Whether navigating a fast-paced environment or shifting priorities, she consistently remains focused and resourceful, delivering high-quality outcomes under any circumstances. Her deep understanding of business needs and the way her work impacts the organization is evident in every project she undertakes."</p>
+        <h4>– Piotr, CTO</h4>
+      </div>
+    </div>
+  </div>
+  <div class="section-divider"></div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="fade-in" data-aos="fade-up">
+  <div class="container">
+    <h2 class="text-center">Look at what I’ve done</h2>
+
+    <!-- Segmented switch -->
+    <div class="projects-switch" role="tablist" aria-label="Project categories">
+      <button class="switch-btn is-active" role="tab" aria-selected="true" tabindex="0" data-show="UX-process">
+        UX research
+      </button>
+      <button class="switch-btn" role="tab" aria-selected="false" tabindex="-1" data-show="data">
+        Data analytics & visualization
+      </button>
+      <button class="switch-btn" role="tab" aria-selected="false" tabindex="-1" data-show="strategy">
+        Product strategy
+      </button>
+      <button class="switch-btn" role="tab" aria-selected="false" tabindex="-1" data-show="design">
+       Design
+      </button>
+      <button class="switch-btn" role="tab" aria-selected="false" tabindex="-1" data-show="automations">
+        Automations
+      </button>
+    </div>
+
+
+    <!-- #1 Analiza doświadczeń i optymalizacje procesów -->
+    <div class="projects-group is-visible" data-group="UX-process">
+      <div class="carousel-wrapper" data-carousel="UX-process">
+        <div class="carousel-track-container">
+          <div class="carousel-track">
+
+            <div class="carousel-slide">
+              <div class="slide-content">
+                <img src="../../images/projects/matura_state_exon_resarch_on_site.png" alt="State exam on-site research" class="slide-image">
+                <div class="slide-text">
+                  <h3>On-site observational research</h3>
+                  <p><span style="color: gray;">Goal:</span> Monitoring logistics for a mass-scale exam event (8k+ students and employees) powered by a custom-built tablet app and analytical dashboards. Ensuring real-time error handling and implementing UX/UI improvements during a multi-day event.</p>
+                  <p><span style="color: gray;">Effect:</span> Implemented immediate UI functional fixes and added security mechanisms, such as forcing system updates on the user side to ensure data consistency. Pinpointed non-automated processes (e.g. examination room equipment logistics) with high potential for future automation. Developed instruction checklists and supporting materials (e.g. contextual site maps with highlighted user flow and app modules used in each station) to streamline the onboarding of temporary staff. Gathered process-speed data to provide insights for future logistical improvements and resource allocation.</p>
+                 </div>
+              </div>
+            </div>
+
+            <div class="carousel-slide">
+              <div class="slide-content">
+                <img src="../../images/projects/exam-journey.png" alt="Exam journey mapping" class="slide-image">
+                <div class="slide-text">
+                  <h3>Exam process redesign</h3>
+                  <p><span style="color: gray;">Goal:</span> Maping the entire examination experience - from preparation to certificate delivery - for students, teachers and school administration. Addressing key pain points and eliminating inefficiencies for all parties.</p>
+                  <p><span style="color: gray;">Effect:</span> Actionable recomendations targeted at root causes of major problems. For example, reducing wasted exam slots by introducing queuing system for students waiting for freed-up terms and fostering greater sense of responsibility in students for their chosen exam dates.</p>
+                </div>
+              </div>
+            </div>
+  
+            <div class="carousel-slide">
+              <div class="slide-content">
+                <img src="../../images/projects/anonimization_software_UX_strategy.png" alt="UX strategy and monitoring for anonymization software" class="slide-image">
+                <div class="slide-text">
+                  <h3>UX strategy, testing & monitoring</h3>
+                  <p><span style="color: gray;">Goal:</span> Increasing conversion by improving the user experience. Analyzing existing data to pinpoint friction and define project KPIs. Shaping new UI strategy and validating it with in-depth interviews and usability tests.</p> 
+                  <p><span style="color: gray;">Effect:</span> Data-backed UI changes with tighter change control: single dashboard tracking clear KPIs and key user events. Also, an A/B testing strategy to guide further improvements.</p> 
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="carousel-controls">
+            <button class="carousel-btn prev" aria-label="Previous slide">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+
+            <div class="carousel-dots"></div>
+
+            <button class="carousel-btn next" aria-label="Next slide">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- #2 Analiza danych -->
+    <div class="projects-group" data-group="data" hidden>
+      <div class="carousel-wrapper" data-carousel="data">
+        <div class="carousel-track-container">
+          <div class="carousel-track">
+
+            <div class="carousel-slide">
+              <div class="slide-content">
+                <img src="../../images/projects/aadoption-board.png" alt="Adoption board" class="slide-image">
+                <div class="slide-text">
+                    <h3>Adoption dashboard</h3>
+                    <p><span style="color: gray;">Goal:</span> Providing an interactive, dynamic report to explore product adoption across multiple dimensions - including breakdowns by features, modules, use cases, as well as user segments.</p>
+                    <p><span style="color: gray;">Effect:</span> Better understanding of pricing package fit and upselling effectiveness - valuable input for shaping new pricing strategies.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-slide">
+              <div class="slide-content">
+                <img src="../../images/projects/jira-dashboard.png" alt="Personalized team work dashboard" class="slide-image">
+                <div class="slide-text">
+                  <h3>Personalized team work dashboard</h3>
+                  <p><span style="color: gray;">Goal:</span> Better overview of Jira task completion progress, including alerts for tasks lingering in selected statuses. Estimation analytics: the gap between initial estimates and actual completion time, as well as time spent on fixes after delivering the first version of code.</p>
+                  <p><span style="color: gray;">Effect:</span> Personalized tables providing an overview of overdue tasks for a specific project and/or employee. Visibility into estimation accuracy (complexity and time), improving future project time estimates.</p>
+                </div>
+              </div>
+            </div>
+  
+            <div class="carousel-slide">
+              <div class="slide-content">
+                <img src="../../images/projects/zapotrzebowanie_na_nauczycieli_na_egzaminy.png" alt="Exam demand vs supply" class="slide-image">
+                <div class="slide-text">
+                  <h3>Calculating supply for exam slots</h3>
+                  <p><span style="color: gray;">Goal:</span> Ensuring the school has sufficient number of teachers to meet exam demand, including buffer for reschedules, while accounting for seasonal variation of teachers' duties and subject-specific peaks of students' preferences.</p>
+                  <p><span style="color: gray;">Effect:</span> Hiring strategy and allocation of multi-subject teachers, avoiding both shortages and excessive overstaffing. Combined behavioral data with students’ declarations to generate personalized timetables, with mechanisms for manual adjustments still ensuring balanced teachers workload and protected reserves for reschedules.</p>
+                </div>
+              </div>
+            </div>
+  
+            <div class="carousel-slide">
+              <div class="slide-content">
+                <img src="../../images/projects/SM_apps_during_pandemic.png" alt="AI feedback script" class="slide-image">
+                <div class="slide-text">
+                  <h3>Report on mobile app usage during the pandemic</h3>
+                  <p><span style="color: gray;">Goal:</span> Analyzing passive mobile data to explore how user behavior and app engagement patterns shifted throughout the COVID-19 pandemic.</p>
+                  <p><span style="color: gray;">Effect:</span> Published article highlighting category-level changes, time trends and adaptation patterns across different user groups.</p>
+                </div>
+              </div>
+            </div>
+  
+            <div class="carousel-slide">
+              <div class="slide-content">
+                <img src="../../images/projects/board-game-analytics.png" alt="Board game analysis" class="slide-image">
+                <div class="slide-text">
+                  <h3>Boardgames popularity analysis</h3>
+                  <p><span style="color: gray;">Goal:</span> Visualizing boardgame design trends based on data from BoardGamesGeek - the most popular global board gaming portal - using its Top 1000 ranking.</p>
+                  <p><span style="color: gray;">Effect:</span> Insights into player preferences and genre dynamics, including the most suitable mechanics for specific game category. This analysis serves as groundwork for future project development.</p>
+                </div>
+              </div>
+            </div>
+  
+            <div class="carousel-slide">
+              <div class="slide-content">
+                <img src="../../images/projects/employee_exp_NPS.png" alt="AI feedback script" class="slide-image">
+                <div class="slide-text">
+                  <h3>Employee experience data processing</h3>
+                  <p><span style="color: gray;">Goal:</span> Transforming raw survey data from 1000 respondents into an insightful, accessible visualizations. Including NPS calculations and statistical significance verification.</p>
+                  <p><span style="color: gray;">Effect:</span>  Clear charts and comparisons that help readers quickly spot significant differences and grasp key trends.</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="carousel-controls">
+            <button class="carousel-btn prev" aria-label="Previous slide">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+
+            <div class="carousel-dots"></div>
+
+            <button class="carousel-btn next" aria-label="Next slide">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- #3 Stretegia UX -->
+    <div class="projects-group" data-group="strategy" hidden>
+      <div class="carousel-wrapper" data-carousel="strategy">
+        <div class="carousel-track-container">
+          <div class="carousel-track">
+
+             <div class="carousel-slide">
+              <div class="slide-content">
+                <img src="../../images/projects/prioritization-board.png" alt="Prioritization board" class="slide-image">
+                <div class="slide-text">
+                  <h3>User needs prioritization board</h3>
+                  <p><span style="color: gray;">Goal:</span> Aggregating feedback from multiple sources - users and internal teams such as Sales, Marketing and Customer Service - to identify the most common needs, uncover market gaps and benchmark innovative ideas against them.</p>
+                  <p><span style="color: gray;">Effect:</span> Improved strategic clarity and more effective initiative prioritization - driven by a clear single-value indicator and its breakdown into key factors like impact, effort and current module assessment by users.</p>
+                </div>
+              </div>
+            </div>
+  
+    
+             <div class="carousel-slide">
+              <div class="slide-content">
+                <img src="../../images/projects/personas-project.png" alt="Personas project" class="slide-image">
+                <div class="slide-text">
+                  <h3>Personas and ICP for SaaS product</h3>
+                  <p><span style="color: gray;">Goal:</span> Segmenting clients and defining personas as well as Ideal Client Profile based on usage patterns, characteristics of the businesses and operating environment.</p>
+                  <p><span style="color: gray;;">Effect:</span> Sharper targeting, clearer communication and better product strategy alignment across entire organization - from Sales and Marketing to Product and Design teams.</p>
+               </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="carousel-controls">
+            <button class="carousel-btn prev" aria-label="Previous slide">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+
+            <div class="carousel-dots"></div>
+
+            <button class="carousel-btn next" aria-label="Next slide">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- #4 Design -->
+    <div class="projects-group" data-group="design" hidden>
+      <div class="carousel-wrapper" data-carousel="design">
+        <div class="carousel-track-container">
+          <div class="carousel-track">
+
+            <div class="carousel-slide">
+              <div class="slide-content">
+                <img src="../../images/projects/SM_menu_millers_law.png" alt="SM menu Miller's Law" class="slide-image">
+                <div class="slide-text">
+                  <h3>Menu redesign for marketing automation app</h3>
+                  <p><span style="color: gray;">Goal:</span> Simplifying the main menu to make navigation faster and more intuitive.</p>
+                  <p><span style="color: gray;">Effect:</span> Improved user orientation by aligning structure with users’ mental models and language. Reduced cognitive load thanks to applying core usability and information architecture principles. Clearer understanding of the product’s modules and connections by clients, leading to increased adoption of underused features and more efficient usage overall.</p>
+                </div>
+              </div>
+            </div>
+  
+            <div class="carousel-slide">
+              <div class="slide-content">
+                <img src="../../images/projects/booking-system.png" alt="Internal booking system" class="slide-image">
+                <div class="slide-text">
+                  <h3>New classroom platform in school ecosystem</h3>
+                  <p><span style="color: gray;">Goal:</span> Providing platform for extracurricular activities for children with disabilities. Key features: dedicated booking list for each student based on their diagnosis, reminders for participants and for teachers to complete documentation, tools for leaders to verify specialists' logs and manage class substitutions, dashboards for analytics and monitoring.</p>
+                  <p><span style="color: gray;">Effect:</span> New platform fully integrated with the main e-learning system, with enhanced accessibility standards in global Design System. Improved organization of classes, safer documentation flows and an all-in-one space to support students with disabilities.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-slide">
+              <div class="slide-content">
+                <img src="../../images/projects/breakfast-games.png" alt="Breakfast logic games – team integration" class="slide-image">
+                <div class="slide-text">
+                  <h3>Short logic games for cross-team integration</h3>
+                  <p><span style="color: gray;">Goal:</span> Designing short, engaging activity: logic mini-games mixed with small-talk prompts to strengthen cross-department integration and highlight the value of building on individual strengths - reinforced by a shared motto displayed on the projector and “unlocked” by teams during the activity.</p>
+                  <p><span style="color: gray;">Effect:</span> Participants were assigned to tables using a profiling survey (based on their strengths and team). The format triggered noticeably stronger cross-department interaction and collaboration than standard morning meetings. Teams wanted to keep the habit of using conversation prompts as icebreakers.</p>
+                  </div>
+              </div>
+            </div>
+
+             <div class="carousel-slide">
+              <div class="slide-content">
+                 <img src="../../images/projects/matura-ops-app.png" alt="Exam operations app – attendance and reserve staffing" class="slide-image">
+                  <div class="slide-text">
+                    <h3>Exam operations app</h3>
+                    <p><span style="color: gray;">Goal:</span> Designing a QR-code-based scanner flow for students and employees that automatically detects the nearest exam session and provides context-aware information, such as next-exam reminders upon exit. Enabling real-time attendance tracking via dashboards and instant assignment of reserve teachers by the exam coordinator whenever an examiner is missing.</p>
+                    <p><span style="color: gray;">Effect:</span> Faster response to staffing gaps thanks to a clear, live overview of exam room readiness. Reliable, real-time data regarding exam attendance and the exact number of people inside the venue for safety and evacuation purposes, significantly improving overall coordination during state exams.</p>
+                  </div>
+              </div>
+            </div>
+  
+  
+            <div class="carousel-slide">
+              <div class="slide-content">
+                <img src="../../images/projects/vr-public-apeaking-trainer.png" alt="VR public speaking trainer" class="slide-image">
+                <div class="slide-text">
+                  <h3>VR feedback design</h3>
+                  <p><span style="color: gray;">Goal:</span> Designing guidance and feedback mechanisms to help users with glossophobia develop effective public speaking habits.</p>
+                  <p><span style="color: gray;">Effect:</span> Intuitive user flows and engaging interaction patterns, grounded in user interviews and academic research - ensuring that the experience is engaging and effectively supports development of public speaking skills and builds user confidence, as well as persuasive skill, over time.</p>
+                </div>
+              </div>
+            </div>
+  
+            <div class="carousel-slide">
+              <div class="slide-content">
+                <img src="../../images/projects/pricing-page.png" alt="Pricing page" class="slide-image">
+                <div class="slide-text">
+                  <h3>Pricing page design</h3>
+                  <p><span style="color: gray;">Goal:</span> Clearly communicating plan offers, limitations, upcoming features and long-term subscription discounts in a user-friendly web app format.</p>
+                  <p><span style="color: gray;">Effect:</span> Improved user understanding of available plans and product roadmap.</p>
+                </div>
+              </div>
+            </div>
+  
+  
+            <div class="carousel-slide">
+              <div class="slide-content">
+                <img src="../../images/projects/prototype-for-testing.png" alt="Prototype for testing" class="slide-image">
+                <div class="slide-text">
+                  <h3>Interactive prototype for usability testing</h3>
+                  <p><span style="color: gray;">Goal:</span> Creating clickable prototype to validate key flows before development. Providing a clear interaction model for developers.</p>
+                  <p><span style="color: gray;">Effect:</span> Ability to quickly test designs without developer implementation - reducing risk and enabling early identification of usability issues. Alignment on user flows and interactions across stakeholders.</p>
+                </div>
+              </div>
+            </div>
+  
+            <!-- <div class="carousel-slide">
+              <div class="slide-content">
+                <img src="../../images/projects/wedding-invitation.png" alt="Prototype for testing" class="slide-image">
+                <div class="slide-text">
+                  <h3>Online wedding invitation</h3>
+                  <p><span style="color: gray;">Goal:</span> Creating a digital wedding invitation to eliminate the need for printing - a more sustainable, eco-friendly solution suitable for a young, tech-savvy audience.</p>
+                  <p><span style="color: gray;">Effect:</span> Easy access to all key event details - such as timing and locations (with one-tap Google Maps redirection) - always available, without relying on easily misplaced paper versions.</p>
+                </div>
+              </div>
+            </div> -->
+
+          </div>
+
+          <div class="carousel-controls">
+            <button class="carousel-btn prev" aria-label="Previous slide">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+
+            <div class="carousel-dots"></div>
+
+            <button class="carousel-btn next" aria-label="Next slide">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- #5 Automatyzacje -->
+    <div class="projects-group" data-group="automations" hidden>
+      <div class="carousel-wrapper" data-carousel="automations">
+        <div class="carousel-track-container">
+          <div class="carousel-track">
+
+            <div class="carousel-slide">
+              <div class="slide-content">
+                <img src="../../images/projects/AI-feedback-script.png" alt="AI feedback script" class="slide-image">
+                <div class="slide-text">
+                  <h3>AI script improving feedback quality</h3>
+                  <p><span style="color: gray;">Goal:</span> Using new technologies and product documentation to automatically classify feedback and enrich it with contextual information - speeding up Design team work.</p>
+                  <p><span style="color: gray;">Effect:</span> Less manual work when linking feedback to current or potential projects. Faster understanding of requests - especially for new and less experienced employees - thanks to instantly available detailed descriptions and references.</p>
+                </div>
+              </div>
+            </div>
+  
+            <div class="carousel-slide">
+              <div class="slide-content">
+                <img src="../../images/projects/hiring-form.png" alt="Hiring form" class="slide-image">
+                <div class="slide-text">
+                  <h3>Dynamic hiring form with PDF generation</h3>
+                  <p><span style="color: gray;">Goal:</span> Transforming static spreadsheet into a fully functional form with automated PDF generation and cloud-based data archiving and storage, streamlining the hiring process.</p>
+                  <p><span style="color: gray;">Effect:</span> Faster process due to automatic generation of required documents - eliminating hard, non-intuitive steps. Fewer documentation errors - thanks to dynamic fields and validation, also reducing the need for time-consuming corrections.</p>
+                </div>
+              </div>
+            </div>
+  
+            <div class="carousel-slide"> 
+              <div class="slide-content">
+                <img src="../../images/projects/automation_for_polna_in_n8n.png" alt="Trip enrollment automation" class="slide-image">
+                <div class="slide-text">
+                  <h3>Trip enrollment automation</h3>
+                  <p><span style="color: gray;">Goal:</span> Generating print-ready PDFs grouped by departure date. Each PDF including a table of submitted data plus accepted declarations and signatures, with dedicated logic for minors (adjusted set of declarations with required guardian consent and signatures).</p>
+                  <p><span style="color: gray;">Effect:</span> One-click printing process for facilitators - from a single folder per trip - speeding up their work and guest check-in.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-slide"> 
+              <div class="slide-content">
+                <img src="../../images/projects/statute-generator.png" alt="School statute generator – survey-driven document creation" class="slide-image">
+                <div class="slide-text">
+                  <h3>School statute generator</h3>
+                  <p><span style="color: gray;">Goal:</span> Generating school statute based on a survey describing the planned school model, supported by domain knowledge from an institution running a program for newly established schools.</p>
+                  <p><span style="color: gray;">Effect:</span> Faster creation of consistent, compliant drafts with fewer errors and manual edits. Making it easier to move from a concept to a ready statute aligned with the school’s needs.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-slide">
+              <div class="slide-content">
+                <img src="../../images/projects/schedule-generator.png" alt="Class schedule generator" class="slide-image">
+                <div class="slide-text">
+                  <h3>Class schedule generator</h3>
+                  <p><span style="color: gray;">Goal:</span> Reducing manual effort in scheduling 300+ class groups held several times a week. Taking into account students' preferred time slots (based on historical data) while avoiding slots collisions within a given student profile, so that students have the widest possible choice and can enroll in multiple classes. Respecting teachers' preferences regarding how their time is distributed across specific class types or student profiles, while maximizing working time utilization.</p>
+                  <p><span style="color: gray;">Effect:</span> Maximized use of teacher availability. Greater diversity of available time slots for students within a given profile. A ready-to-upload schedule for the classes platform, significantly speeding up the class-creation process.</p>
+                </div>
+              </div>
+            </div>
+            
+
+          </div>
+
+          <div class="carousel-controls">
+            <button class="carousel-btn prev" aria-label="Previous slide">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+
+            <div class="carousel-dots"></div>
+
+            <button class="carousel-btn next" aria-label="Next slide">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  
+
+<!-- About me -->
+<section id="about" class="section-dark fade-in" data-aos="fade-up">
+  <div class="section-divider"></div>
+  <div class="container">
+
+    <!-- <h2>More about me</h2>  -->
+    <div class="about-me">
+      <img src="../../images/kinga-kornacka-photo.png" alt="Your photo" class="about-photo">
+      <div class="chat-bubble">
+        <p>I’m a UX Architect, Cognitive Specialist, and Data Analyst passionate about turning complex ideas into simple, intuitive digital solutions.</p>
+        <p>My background in Business Psychology and Human-Computer Interaction helps me bridge the gap between user needs and business goals - with data always leading the way.</p>
+      </div>
+    </div>
+
+  </div>
+  <div class="section-divider"></div>
+</section>
+
+
+<!-- Offer -->
+<section id="services" class="fade-in" data-aos="fade-up">
+  <div class="container">
+   <!-- <h2>Services</h2> -->
+<h2 class="text-center">What can I do for you?</h2>
+
+    <div class="oferta-grid">
+
+      <!-- UX Research -->
+      <div class="card card-wide">
+        <div class="card-content">
+          <div class="card-title-wrapper">
+            <img src="../../images/icon-ux-research.png" alt="UX Research" style="width: 50px;">
+            <h3>Service Design / UX Research</h3>
+          </div>
+          <p>Helping your product meet real user needs through proper research - using proper methodologies, mapping jobs to be done and customer journey, conducting qualitative and quantitative tests.</p>
+          <p>Gain actionable insights to optimize the UX and drive product success.</p>
+          <p><span style="color: gray;">Deliverables:</span> <strong>User testing and interviews reports, highlighted pain points and success areas, UX improvement recommendations</strong></p>
+          <p><span style="color: gray;">Outcomes:</span> <strong>Enhanced usability, reduced design risk, increased conversions through smoother user flows</strong></p>
+        </div>
+      </div>
+      
+      <!-- Data Analysis -->
+      <div class="card card-wide">
+        <div class="card-content">
+          <div class="card-title-wrapper">
+            <img src="../../images/icon-data-analysis.png" alt="Data Analysis" style="width: 50px;">
+            <h3>Data Analysis</h3>
+          </div>
+          <p>Transforming raw data into clear dashboards and strategic insights.</p>
+          <p>Discover hidden patterns to empower smarter and faster decision-making.</p>
+          <p><span style="color: gray;">Deliverables:</span> <strong>Dashboards, analytical reports with data visualizations and verified hypotheses</strong></p>
+          <p><span style="color: gray;">Outcomes:</span> <strong>Clear and actionable insights to reduce risk and strengthen arguments with facts – not opinions</strong></p>
+        </div>
+      </div>
+      
+      <!-- Predictive Analytics 
+      <div class="card card-wide">
+        <div class="card-content">
+          <div class="card-title-wrapper">
+            <img src="../../images/icon-predictive-analytics.png" alt="Predictive Analytics" style="width: 50px;">
+            <h3>Predictive Analytics</h3>
+          </div>
+          <p>Building predictive models to forecast behaviors, optimize customer journeys, and support strategic decisions. From discovery to model deployment and evaluation.</p>
+          <p><span style="color: gray;">Deliverables:</span> <strong>Predictive models with proper documentation and guidance for effective use</strong></p>
+          <p><span style="color: gray;">Outcomes:</span> <strong>Improved forecasting (e.g. growth, churn) for better preparedness and more confident strategic decisions based on future trends</strong></p>
+        </div>
+      </div>-->
+      
+      <!-- Automation -->
+      <div class="card card-wide">
+        <div class="card-content">
+          <div class="card-title-wrapper">
+            <img src="../../images/icon-automation.png" alt="Automation" style="width: 50px;">
+            <h3>Automation</h3>
+          </div>
+          <p>Automating workflows and optimizing manual processes using AI and Python scripts.</p>
+          <p>Delivering faster operations and enhanced efficiency through tailored automation solutions.</p>
+          <p><span style="color: gray;">Deliverables:</span> <strong>Python scripts, dynamic forms and other simple apps, custom automation workflows</strong></p>
+          <p><span style="color: gray;">Outcomes:</span> <strong>Reduced manual effort and costs, streamlined operations and error prevention</strong></p>
+        </div>
+      </div>
+
+
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Consultation -->
+<section id="consultation" class="section-dark fade-in" data-aos="fade-up">
+  <div class="section-divider"></div>
+  <div class="container">
+    <p>Let’s discuss how optimized processes, smart data, and user-centered strategies can transform your business.<br> Schedule a free 30-minute online meeting.</p>
+    <a href="https://calendar.app.google/JPUhYfYCmYX7eH3z6" target="_blank" class="button inline-block" style="float: right;"><span>Book consultation</span></a>
+  </div>
+</section>
+
+<script>
+  AOS.init();
+  
+  const dynamicContent = document.getElementById('dynamic-content');
+  const cursor = document.getElementById('cursor');
+  
+  const phrases = ["Kinga", "UX Researcher", "Information Architect", "Data Analyst"];
+  let phraseIndex = 0;
+  let letterIndex = 0;
+
+
+
+let isHeroVisible = true;
+let typingPaused = false;
+
+const observer = new IntersectionObserver(
+  (entries) => {
+    entries.forEach(entry => {
+      isHeroVisible = entry.isIntersecting;
+    });
+  },
+  { threshold: 0.1 }
+);
+
+observer.observe(document.getElementById('hero'));
+
+setInterval(() => {
+  if (isHeroVisible && typingPaused) {
+    typingPaused = false;
+    if (letterIndex === 0) {
+      typePhrase();
+    } else if (letterIndex < phrases[phraseIndex].length) {
+      typePhrase();
+    } else {
+      erasePhrase();
+    }
+  }
+}, 1000);
+
+
+  
+  function typePhrase() {
+  if (!isHeroVisible) {
+    typingPaused = true;
+    return;
+  }
+
+  typingPaused = false;
+
+  if (letterIndex < phrases[phraseIndex].length) {
+    dynamicContent.textContent += phrases[phraseIndex][letterIndex];
+    letterIndex++;
+    setTimeout(typePhrase, 100);
+  } else {
+    cursor.style.opacity = '0';
+    setTimeout(() => {
+      cursor.style.opacity = '1';
+      erasePhrase();
+    }, 1500);
+  }
+}
+
+function erasePhrase() {
+  if (!isHeroVisible) {
+    typingPaused = true;
+    return;
+  }
+
+  typingPaused = false;
+
+  if (letterIndex > 0) {
+    dynamicContent.textContent = phrases[phraseIndex].substring(0, letterIndex - 1);
+    letterIndex--;
+    setTimeout(erasePhrase, 50);
+  } else {
+    phraseIndex = (phraseIndex + 1) % phrases.length;
+    setTimeout(typePhrase, 500);
+  }
+}
+
+
+  
+  // Scroll progress
+  window.addEventListener('scroll', () => {
+    const scrollProgress = (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100;
+    document.getElementById('progress-bar').style.width = `${scrollProgress}%`;
+  });
+  
+ 
+  // Mobile menu
+  const menuToggle = document.querySelector('.menu-toggle');
+  const navLinks = document.querySelector('.nav-links');
+  menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+    menuToggle.classList.toggle('open');
+  });
+  const links = document.querySelectorAll('.nav-links a');
+  links.forEach(link => {
+    link.addEventListener('click', () => {
+      navLinks.classList.remove('active');
+      menuToggle.classList.remove('open');
+    });
+  });
+
+ // Global function
+function initProjectsSwitch() {
+  const switchEl = document.querySelector('#projects .projects-switch');
+  if (!switchEl) return;
+
+  const buttons = Array.from(switchEl.querySelectorAll('.switch-btn'));
+  const groups = Array.from(document.querySelectorAll('#projects .projects-group'));
+
+  function show(key) {
+    groups.forEach(g => {
+      const match = g.dataset.group === key;
+      if (match) g.removeAttribute('hidden');
+      else g.setAttribute('hidden', '');
+    });
+
+    buttons.forEach(btn => {
+      const active = btn.dataset.show === key;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-selected', active ? 'true' : 'false');
+      btn.tabIndex = active ? 0 : -1;
+    });
+
+    const wrapper = document.querySelector(`#projects .projects-group[data-group="${key}"] .carousel-wrapper`);
+    if (wrapper?._carouselApi?.refresh) wrapper._carouselApi.refresh();
+  }
+
+  buttons.forEach(btn => btn.addEventListener('click', () => show(btn.dataset.show)));
+
+  switchEl.addEventListener('keydown', (e) => {
+    const currentIndex = buttons.findIndex(b => b.classList.contains('is-active'));
+    if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+
+    e.preventDefault();
+    const nextIndex =
+      e.key === 'ArrowRight'
+        ? (currentIndex + 1) % buttons.length
+        : (currentIndex - 1 + buttons.length) % buttons.length;
+
+    buttons[nextIndex].focus();
+    show(buttons[nextIndex].dataset.show);
+  });
+
+  // ustaw stan początkowy (ważne, jeśli HTML/CSS się rozjedzie)
+  const initial = buttons.find(b => b.classList.contains('is-active'))?.dataset.show || buttons[0].dataset.show;
+  show(initial);
+}
+
+function initCarousel(wrapper) {
+  const track = wrapper.querySelector('.carousel-track');
+  const slides = track ? Array.from(track.children) : [];
+  const prevBtn = wrapper.querySelector('.carousel-btn.prev');
+  const nextBtn = wrapper.querySelector('.carousel-btn.next');
+  const dotsContainer = wrapper.querySelector('.carousel-dots');
+  const container = wrapper.querySelector('.carousel-track-container');
+
+  if (!track || slides.length === 0 || !prevBtn || !nextBtn || !dotsContainer || !container) return;
+
+  let currentIndex = 0;
+  let startX = 0;
+  let userInteracted = false;
+  let autoplay = null;
+
+  function setCarouselHeight() {
+    let maxHeight = 0;
+    slides.forEach(slide => {
+      slide.style.height = 'auto';
+      const h = slide.offsetHeight;
+      if (h > maxHeight) maxHeight = h;
+    });
+    wrapper.style.height = `${maxHeight}px`;
+    container.style.height = `${maxHeight}px`;
+  }
+
+  function ensureImagesLoaded(callback) {
+    const images = wrapper.querySelectorAll('.carousel-slide img');
+    let loaded = 0;
+    const total = images.length;
+    if (total === 0) { callback(); return; }
+
+    images.forEach(img => {
+      if (img.complete) {
+        loaded++;
+      } else {
+        img.addEventListener('load', () => { if (++loaded === total) callback(); });
+        img.addEventListener('error', () => { if (++loaded === total) callback(); });
+      }
+    });
+
+    if (loaded === total) callback();
+  }
+
+  function updateDots() {
+    const dots = dotsContainer.querySelectorAll('.carousel-dot');
+    dots.forEach(d => d.classList.remove('active'));
+    if (dots[currentIndex]) dots[currentIndex].classList.add('active');
+  }
+
+  function updateCarousel() {
+    const activeSlide = slides[currentIndex];
+    const containerCenter = container.offsetWidth / 2;
+    const slideCenter = activeSlide.offsetLeft + activeSlide.offsetWidth / 2;
+    const scrollPosition = slideCenter - containerCenter;
+
+    track.style.transform = `translateX(${-scrollPosition}px)`;
+
+    slides.forEach(s => s.classList.remove('active'));
+    activeSlide.classList.add('active');
+
+    updateDots();
+    setCarouselHeight();
+  }
+
+  function pauseAutoplay() {
+    if (autoplay) clearInterval(autoplay);
+    autoplay = null;
+  }
+
+  function startAutoplay() {
+    if (autoplay || userInteracted) return;
+    autoplay = setInterval(() => {
+      currentIndex = (currentIndex + 1) % slides.length;
+      updateCarousel();
+    }, 3000);
+  }
+
+  dotsContainer.innerHTML = '';
+  slides.forEach((_, index) => {
+    const dot = document.createElement('button');
+    dot.classList.add('carousel-dot');
+    if (index === 0) dot.classList.add('active');
+    dotsContainer.appendChild(dot);
+
+    dot.addEventListener('click', () => {
+      currentIndex = index;
+      updateCarousel();
+    });
+  });
+
+  slides.forEach((slide, index) => {
+    slide.addEventListener('click', () => {
+      if (index !== currentIndex) {
+        currentIndex = index;
+        updateCarousel();
+      }
+    });
+  });
+
+  prevBtn.addEventListener('click', () => {
+    currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+    updateCarousel();
+    userInteracted = true;
+    pauseAutoplay();
+  });
+
+  nextBtn.addEventListener('click', () => {
+    currentIndex = (currentIndex + 1) % slides.length;
+    updateCarousel();
+    userInteracted = true;
+    pauseAutoplay();
+  });
+
+  track.addEventListener('touchstart', (e) => {
+    startX = e.touches[0].clientX;
+  }, { passive: true });
+
+  track.addEventListener('touchend', (e) => {
+    const endX = e.changedTouches[0].clientX;
+    const deltaX = endX - startX;
+
+    if (deltaX > 50) {
+      currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+      updateCarousel();
+    } else if (deltaX < -50) {
+      currentIndex = (currentIndex + 1) % slides.length;
+      updateCarousel();
+    }
+    userInteracted = true;
+    pauseAutoplay();
+  });
+
+  wrapper.addEventListener('touchstart', () => { userInteracted = true; pauseAutoplay(); }, { passive: true });
+  wrapper.addEventListener('mousedown', () => { userInteracted = true; pauseAutoplay(); });
+
+  const localObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) startAutoplay();
+      else pauseAutoplay();
+    });
+  }, { threshold: 0.25 });
+
+  localObserver.observe(wrapper);
+
+  ensureImagesLoaded(() => {
+    setCarouselHeight();
+    updateCarousel();
+  });
+
+  wrapper._carouselApi = {
+    refresh: () => {
+      setCarouselHeight();
+      updateCarousel();
+    }
+  };
+
+  window.addEventListener('resize', () => {
+    setCarouselHeight();
+    updateCarousel();
+  });
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  // dynamic text
+  dynamicContent.textContent = '';
+  cursor.textContent = '_';
+  typePhrase();
+
+  // init carousels
+  document.querySelectorAll('#projects .carousel-wrapper').forEach(initCarousel);
+
+  // init switch
+  initProjectsSwitch();
+
+  // testimonials loop
+  const testimonialGrid = document.querySelector('.testimonial-grid');
+  testimonialGrid.innerHTML += testimonialGrid.innerHTML;
+  const section = document.getElementById('testimonials');
+
+  section.addEventListener('mouseenter', () => { testimonialGrid.style.animationPlayState = 'paused'; });
+  section.addEventListener('mouseleave', () => { testimonialGrid.style.animationPlayState = 'running'; });
+
+  let testimonialPaused = false;
+  section.addEventListener('click', () => {
+    testimonialPaused = !testimonialPaused;
+    testimonialGrid.style.animationPlayState = testimonialPaused ? 'paused' : 'running';
+  });
+
+  // deadclick tooltip
+  const tooltip = document.getElementById('deadclick-tooltip');
+  const overlay = document.getElementById('deadclick-overlay');
+  let tooltipTimeout;
+
+  document.body.addEventListener('click', (e) => {
+    const clickedWrapper = e.target.closest('#projects .carousel-wrapper');
+    let isCentralSlide = false;
+
+    if (clickedWrapper) {
+      const activeSlide = clickedWrapper.querySelector('.carousel-slide.active');
+      isCentralSlide = activeSlide && e.target.closest('.carousel-slide') === activeSlide;
+    }
+
+    const isOfferCard = e.target.closest('.oferta-grid .card');
+    if (!isCentralSlide && !isOfferCard) return;
+
+    overlay.classList.add('show');
+    setTimeout(() => tooltip.classList.add('show'), 10);
+
+    clearTimeout(tooltipTimeout);
+    tooltipTimeout = setTimeout(() => {
+      tooltip.classList.remove('show');
+      setTimeout(() => overlay.classList.remove('show'), 300);
+    }, 3000);
+  }, true);
+
+  overlay.addEventListener('click', (e) => {
+    if (e.target === overlay) {
+      tooltip.classList.remove('show');
+      setTimeout(() => overlay.classList.remove('show'), 300);
+    }
+  });
+});
+
+
+
+</script>
+
+<noscript>
+  <p style="color:red;">Please enable JavaScript to view the interactive parts of this site.</p>
+</noscript>
+
+
+<!-- Deadclick Tooltip -->
+<div id="deadclick-overlay">
+  <div id="deadclick-tooltip">
+    <div class="tooltip-content">
+      <p>
+        <strong style="display:block; font-size:18px; margin-bottom:8px;">Wanna know more?</strong>
+        Let's meet and talk!
+      </p>
+      <a href="https://calendar.app.google/JPUhYfYCmYX7eH3z6" target="_blank" class="button inline-block">
+        <span>Pick a time</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+  
+</body>
+</html>
